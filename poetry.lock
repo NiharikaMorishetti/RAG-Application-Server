@@ -288,6 +288,25 @@ files = [
 ]
 
 [[package]]
+name = "clerk-backend-api"
+version = "5.0.2"
+description = "Python Client SDK for clerk.dev"
+optional = false
+python-versions = ">=3.10"
+groups = ["main"]
+files = [
+    {file = "clerk_backend_api-5.0.2-py3-none-any.whl", hash = "sha256:33e26c678841cdb7072a8de86e0ddbe75cbeb178075dbb6f690e47f6e8426e7e"},
+    {file = "clerk_backend_api-5.0.2.tar.gz", hash = "sha256:289eb90a5a40cab34260062ee1f01f899e574731fb065c57aa822aec70867c27"},
+]
+
+[package.dependencies]
+cryptography = ">=45.0.0,<47.0.0"
+httpcore = ">=1.0.9"
+httpx = ">=0.28.1"
+pydantic = ">=2.11.2"
+pyjwt = ">=2.9.0,<3.0.0"
+
+[[package]]
 name = "click"
 version = "8.3.1"
 description = "Composable command line interface toolkit"
@@ -2000,4 +2019,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13"
-content-hash = "dbf2e446f5d0fa1e2d8bc64f830a1f2a12c5c3427dd665003a46b72523a586fe"
+content-hash = "70f37c131fadc8cd35fb65c643dc6dbd03eaca00a745f0f2326af4741c71e954"
